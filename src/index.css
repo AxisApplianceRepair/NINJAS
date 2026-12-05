@@ -1,0 +1,8 @@
+@font-face {
+  font-family: "Inter";
+  src: url("./assets/fonts/Inter-Medium.ttf") format("truetype");
+}
+
+body {
+  margin: 0;
+}
